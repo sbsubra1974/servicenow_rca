@@ -1,0 +1,7 @@
+anthropic
+claude-agent-sdk
+flask
+PyGithub
+mcp
+httpx
+pydantic
