@@ -1,0 +1,12 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "mcp__rca__git_blame_line",
+        "hooks": [
+          { "type": "command", "command": "python .claude/hook/validate_bug_location.py" }
+        ]
+      }
+    ]
+  }
+}
